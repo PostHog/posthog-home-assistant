@@ -1,0 +1,12 @@
+{
+  "domain": "posthog",
+  "name": "PostHog",
+  "codeowners": ["@sakce"],
+  "config_flow": true,
+  "documentation": "https://github.com/PostHog/ha-posthog",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/PostHog/ha-posthog/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

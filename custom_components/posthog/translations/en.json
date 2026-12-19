@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to PostHog",
+        "description": "Events go to the PostHog project whose API key you enter. Choose which entities to send after setup, under Configure.",
+        "data": {
+          "region": "Cloud region",
+          "api_key": "Project API key"
+        },
+        "data_description": {
+          "api_key": "Starts with phc_. Find it in PostHog under Project settings."
+        }
+      }
+    },
+    "error": {
+      "invalid_api_key": "A project API key starts with phc_."
+    },
+    "abort": {
+      "already_configured": "This PostHog project is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "What to send",
+        "description": "A state change of any selected entity, or of any entity in a selected domain, is sent as a home_state_changed event.",
+        "data": {
+          "entities": "Entities",
+          "domains": "Domains"
+        }
+      }
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "eu": "EU cloud",
+        "us": "US cloud"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "events_sent": { "name": "Events sent" },
+      "events_queued": { "name": "Events queued" },
+      "send_failures": { "name": "Send failures" },
+      "events_dropped": { "name": "Events dropped" }
+    }
+  }
+}
