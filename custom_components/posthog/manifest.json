@@ -3,10 +3,10 @@
   "name": "PostHog",
   "codeowners": ["@sakce"],
   "config_flow": true,
-  "documentation": "https://github.com/PostHog/ha-posthog",
+  "documentation": "https://github.com/PostHog/posthog-home-assistant",
   "integration_type": "service",
   "iot_class": "cloud_push",
-  "issue_tracker": "https://github.com/PostHog/ha-posthog/issues",
+  "issue_tracker": "https://github.com/PostHog/posthog-home-assistant/issues",
   "requirements": [],
   "version": "0.1.0"
 }
