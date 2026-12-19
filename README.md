@@ -44,8 +44,8 @@ as a custom repository of type Integration.
 ## Set up
 
 1. Go to **Settings → Devices & services → Add integration → PostHog**.
-2. Choose the EU or US cloud and enter the project API key. It starts with `phc_`
-   and is listed under Project settings in PostHog.
+2. Choose the EU or US cloud and enter the project token. It starts with `phc_`
+   and is under Settings → Project → Project token in PostHog.
 3. Open **Configure** on the integration and choose the entities or domains to send.
 
 ## Develop

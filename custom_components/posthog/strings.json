@@ -3,18 +3,18 @@
     "step": {
       "user": {
         "title": "Connect to PostHog",
-        "description": "Events go to the PostHog project whose API key you enter. Choose which entities to send after setup, under Configure.",
+        "description": "Events go to the PostHog project whose project token you enter. Choose which entities to send after setup, under Configure.",
         "data": {
           "region": "Cloud region",
-          "api_key": "Project API key"
+          "api_key": "Project token"
         },
         "data_description": {
-          "api_key": "Starts with phc_. Find it in PostHog under Project settings."
+          "api_key": "Starts with phc_. Find it in PostHog under Settings → Project → Project token."
         }
       }
     },
     "error": {
-      "invalid_api_key": "A project API key starts with phc_."
+      "invalid_project_token": "A project token starts with phc_."
     },
     "abort": {
       "already_configured": "This PostHog project is already set up."
@@ -42,10 +42,18 @@
   },
   "entity": {
     "sensor": {
-      "events_sent": { "name": "Events sent" },
-      "events_queued": { "name": "Events queued" },
-      "send_failures": { "name": "Send failures" },
-      "events_dropped": { "name": "Events dropped" }
+      "events_sent": {
+        "name": "Events sent"
+      },
+      "events_queued": {
+        "name": "Events queued"
+      },
+      "send_failures": {
+        "name": "Send failures"
+      },
+      "events_dropped": {
+        "name": "Events dropped"
+      }
     }
   }
 }

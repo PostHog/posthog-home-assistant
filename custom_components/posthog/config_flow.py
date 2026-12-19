@@ -38,7 +38,7 @@ class PostHogConfigFlow(ConfigFlow, domain=DOMAIN):
         if user_input is not None:
             api_key = user_input[CONF_API_KEY].strip()
             if not api_key.startswith("phc_"):
-                errors[CONF_API_KEY] = "invalid_api_key"
+                errors[CONF_API_KEY] = "invalid_project_token"
             else:
                 await self.async_set_unique_id(api_key)
                 self._abort_if_unique_id_configured()
